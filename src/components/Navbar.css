@@ -1,0 +1,67 @@
+.nav-link {
+    position: relative;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+/* Active link */
+.nav-link.active {
+    color: #f8d477 !important;
+    background-color: rgba(248, 212, 119, 0.15);
+    /* soft gold bg */
+}
+
+/* Underline */
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    bottom: 4px;
+    width: 80%;
+    height: 2px;
+    background-color: #f8d477;
+}
+
+.navbar-nav .nav-link,
+.navbar-nav .nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;           
+    padding: 6px 16px;
+}
+
+/* Hover effect */
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Login & Signup buttons */
+.nav-btn {
+    border-radius: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Login button */
+.nav-btn.login {
+    color: #f8d477;
+    border: 1px solid #f8d477;
+}
+
+.nav-btn.login:hover {
+    background-color: #f8d477;
+    color: #000;
+}
+
+/* Signup button */
+.nav-btn.signup {
+    background-color: #f8d477;
+    color: #000;
+}
+
+.nav-btn.signup:hover {
+    background-color: #e6c05f;
+}
